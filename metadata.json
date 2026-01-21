@@ -1,0 +1,5 @@
+{
+  "name": "HeroForge AI",
+  "description": "A high-end superhero creator and editor using Gemini 2.5 Flash Image to bring your heroic visions to life with names and cinematic visuals.",
+  "requestFramePermissions": []
+}
